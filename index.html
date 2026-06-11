@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="You're invited — Daham & Pawani's Engagement Celebration" />
+  <title>Daham &amp; Pawani · Engagement Invitation</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ░░░ Decorative animated petal canvas ░░░ -->
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <!-- ░░░ Intro curtain reveal ░░░ -->
+  <div id="curtain" class="curtain">
+    <div class="curtain__inner">
+      <span class="curtain__monogram">D &amp; P</span>
+      <span class="curtain__sub">a celebration of love</span>
+    </div>
+  </div>
+
+  <!-- ░░░ HERO ░░░ -->
+  <header class="hero" id="top">
+    <div class="hero__frame">
+      <p class="hero__eyebrow reveal">Together with their families</p>
+
+      <h1 class="hero__names">
+        <span class="name" data-anime>Daham</span>
+        <span class="amp">&amp;</span>
+        <span class="name" data-anime>Pawani</span>
+      </h1>
+
+      <p class="hero__invite reveal">request the pleasure of your company<br />at their Engagement Ceremony</p>
+
+      <div class="hero__date reveal">
+        <span>Saturday</span>
+        <strong>12 · 09 · 2026</strong>
+        <span>The Rosewood Pavilion</span>
+      </div>
+
+      <a class="btn hero__cta reveal" href="#rsvp">Reserve your seat</a>
+    </div>
+
+    <div class="hero__scroll reveal" aria-hidden="true">
+      <span></span>Scroll
+    </div>
+  </header>
+
+  <!-- ░░░ COUNTDOWN ░░░ -->
+  <section class="countdown section" id="countdown">
+    <h2 class="section__title reveal">Counting down to forever</h2>
+    <div class="countdown__grid">
+      <div class="count reveal"><span id="cd-days">00</span><label>Days</label></div>
+      <div class="count reveal"><span id="cd-hours">00</span><label>Hours</label></div>
+      <div class="count reveal"><span id="cd-mins">00</span><label>Minutes</label></div>
+      <div class="count reveal"><span id="cd-secs">00</span><label>Seconds</label></div>
+    </div>
+  </section>
+
+  <!-- ░░░ STORY ░░░ -->
+  <section class="story section" id="story">
+    <h2 class="section__title reveal">Our little story</h2>
+    <div class="timeline">
+      <article class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <h3>The first hello</h3>
+        <p>A rainy afternoon, a shared umbrella, and a conversation that never really ended.</p>
+        <span class="tl-year">2021</span>
+      </article>
+      <article class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <h3>The adventures</h3>
+        <p>Mountains, midnight drives, and a hundred cups of coffee later — we just knew.</p>
+        <span class="tl-year">2023</span>
+      </article>
+      <article class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <h3>The question</h3>
+        <p>On a quiet rooftop under string lights, one knee, and one very happy yes.</p>
+        <span class="tl-year">2026</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- ░░░ DETAILS ░░░ -->
+  <section class="details section" id="details">
+    <h2 class="section__title reveal">The celebration</h2>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="card__icon">🕊️</div>
+        <h3>When</h3>
+        <p>Saturday, 12 September 2026<br />Ceremony at 6:00 PM<br />Dinner &amp; dancing to follow</p>
+      </div>
+      <div class="card reveal">
+        <div class="card__icon">🌿</div>
+        <h3>Where</h3>
+        <p>The Rosewood Pavilion<br />24 Garden Avenue<br />Bengaluru, India</p>
+      </div>
+      <div class="card reveal">
+        <div class="card__icon">✨</div>
+        <h3>Dress code</h3>
+        <p>Garden formal<br />Blush, ivory &amp; sage tones<br />encouraged</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░ RSVP ░░░ -->
+  <section class="rsvp section" id="rsvp">
+    <div class="rsvp__card reveal">
+      <h2 class="section__title">Will you join us?</h2>
+      <p class="rsvp__lead">Kindly respond by 15 August 2026.</p>
+
+      <form id="rsvp-form" novalidate>
+        <div class="field">
+          <input type="text" id="guest" name="guest" required placeholder=" " />
+          <label for="guest">Your name</label>
+        </div>
+
+        <div class="field">
+          <input type="number" id="seats" name="seats" min="1" max="6" value="1" required placeholder=" " />
+          <label for="seats">Number of guests</label>
+        </div>
+
+        <fieldset class="choice">
+          <legend>Can you make it?</legend>
+          <label><input type="radio" name="attending" value="yes" checked /> Joyfully accepts</label>
+          <label><input type="radio" name="attending" value="no" /> Regretfully declines</label>
+        </fieldset>
+
+        <div class="field">
+          <textarea id="note" name="note" rows="3" placeholder=" "></textarea>
+          <label for="note">A note for the couple (optional)</label>
+        </div>
+
+        <button type="submit" class="btn btn--full">Send my RSVP</button>
+      </form>
+
+      <p id="rsvp-msg" class="rsvp__msg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ░░░ FOOTER ░░░ -->
+  <footer class="footer">
+    <p class="footer__mono">D &amp; P</p>
+    <p class="footer__tag">#DahamFoundPawani</p>
+    <p class="footer__fine">With love, and a little bit of magic — 2026</p>
+  </footer>
+
+  <!-- anime.js -->
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
